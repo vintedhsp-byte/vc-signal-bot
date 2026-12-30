@@ -1,6 +1,6 @@
 # VC Signals — Multi-VC Overlaps Report
 
-_Auto-generated: 2026-12-30 06:36 (Europe/Paris)_
+_Auto-generated: 2026-12-30 17:06 (Europe/Paris)_
 
 
 ## Today’s new overlaps
